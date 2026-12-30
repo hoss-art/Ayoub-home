@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>أيوب هوم - متجر مستلزمات المطبخ والمنزل</title>
   <style>
+    ​<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     /* =========================================
        Ayoub Home - Design Tokens
        Emerald (#0f3d3e) + Gold (#c88a4b) + Cream (#faf8f5)
@@ -2961,5 +2962,11 @@
       });
     });
   </script>
+  <script>
+  const supabaseUrl = 'sb_publishable_g6wNzsp7-bKyrzSbMqvxIA_CBlfGifo';
+  const supabaseKey = ' sb_publishable';
+  const supabase = supabase.createClient(supabaseUrl, supabaseKey);
+</script>
+
 </body>
 </html>
